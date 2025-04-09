@@ -48,8 +48,8 @@ This repository is continuously updated with new content. Feel free to ⭐ star 
 
 Let's connect and grow together in the SRE and DevOps community.
 
-- 💼 [LinkedIn](www.linkedin.com/in/bharath-kumar-reddy2103)  
-- 🌍 [GitHub Profile](https://github.com/BharathKumarReddy2103)
+- 💼 (www.linkedin.com/in/bharath-kumar-reddy2103)  
+- 🌍 (https://github.com/BharathKumarReddy2103)
 
 ---
 
