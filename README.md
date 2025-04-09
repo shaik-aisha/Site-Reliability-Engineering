@@ -46,7 +46,7 @@ This repository is continuously updated with new content. Feel free to ⭐ star 
 
 ## 📌 Connect With Me
 
-Let's connect and grow together in the SRE and DevOps community!
+Let's connect and grow together in the SRE and DevOps community.
 
 - 💼 [LinkedIn](www.linkedin.com/in/bharath-kumar-reddy2103)  
 - 🌍 [GitHub Profile](https://github.com/BharathKumarReddy2103)
